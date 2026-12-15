@@ -41,7 +41,7 @@
 #### 🛍️ [Alvar Lab](https://www.alvarlab.com)
 A multi-tenant e-commerce SaaS that helps local retailers sell online. Every merchant gets their own storefront and admin dashboard, shoppers sign in with WhatsApp OTP through a direct Meta WhatsApp Cloud API integration, and the whole platform runs in production on AWS with end-to-end tests in Playwright.
 
-`React` `Node.js` `PostgreSQL` `AWS` `WhatsApp Cloud API` `Playwright`
+`Next.js` `Node.js` `PostgreSQL` `AWS` `WhatsApp Cloud API` `Playwright`
 
 #### 🖨️ Print shop management suite
 Business software for a printing shop: a web admin dashboard and an Android and iOS staff app with role-based access, designed to grow into a multi-tenant SaaS.
