@@ -23,14 +23,14 @@
 ### 🛠️ Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,materialui,angular,nodejs,express&perline=10" alt="Frontend and backend" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,materialui,angular,nodejs,express&perline=11" alt="Frontend and backend" />
   <br />
   <img src="https://skillicons.dev/icons?i=python,postgres,redis,mongodb,aws,docker,githubactions,vercel,git,figma&perline=10" alt="Data, cloud and tools" />
 </p>
 
 | Area | What I use |
 |---|---|
-| **Frontend** | React, React Native, TypeScript, JavaScript, Tailwind CSS, MUI, Angular |
+| **Frontend** | React, Next.js, React Native, TypeScript, JavaScript, Tailwind CSS, MUI, Angular |
 | **Backend** | Node.js, Express.js, Python, REST APIs, Prisma, Hasura |
 | **Data** | PostgreSQL, Redis, MongoDB |
 | **Real-time and AI** | WebRTC, LiveKit, Socket.io, LLM APIs |
