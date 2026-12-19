@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ram Vignesh Kumar K</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=1F5FBF&center=true&vCenter=true&width=640&lines=Full+Stack+Engineer;Frontend+%E2%80%A2+Backend+%E2%80%A2+DevOps;I+design%2C+build+and+ship+web+products" alt="Full Stack Engineer. Frontend, backend and DevOps." />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=1F5FBF&center=true&vCenter=true&width=640&lines=Full+Stack+Engineer;Frontend+%E2%80%A2+Backend+%E2%80%A2+DevOps;I+design%2C+build+and+ship+web+and+mobile+products" alt="Full Stack Engineer. Frontend, backend and DevOps." />
 </p>
 
 <p align="center">
@@ -14,9 +14,9 @@
 
 ### About me
 
-I design, build and ship web products, from the screen people touch to the servers behind it.
+I design, build and ship web and mobile products, from the screen people touch to the servers behind it.
 
-- **Frontend:** interfaces in React, Next.js, TypeScript and Angular, including real-time voice in the browser.
+- **Frontend:** web interfaces in React, Next.js, TypeScript and Angular, including real-time voice in the browser, and mobile apps in React Native.
 - **Backend:** APIs in Node.js and Python, with PostgreSQL, and Redis caching that refreshes when data changes.
 - **DevOps:** AWS, Docker, Linux and GitHub Actions.
 - **AI in my work:** AI agents write the code and the tests side by side. The architecture, the plan and the final check are mine.
@@ -33,7 +33,8 @@ I design, build and ship web products, from the screen people touch to the serve
 
 | Area | What I use |
 |---|---|
-| **Frontend** | React, Next.js, React Native, Angular, TypeScript, JavaScript, Redux, Tailwind CSS, MUI, shadcn/ui |
+| **Frontend** | React, Next.js, Angular, TypeScript, JavaScript, Redux, Tailwind CSS, MUI, shadcn/ui |
+| **Mobile** | React Native |
 | **Backend** | Node.js, Express, Python, PHP (Moodle), REST APIs, Prisma, Hasura |
 | **Data** | PostgreSQL, Redis, MongoDB |
 | **DevOps** | AWS, Docker, Linux, PM2, GitHub Actions, Vercel, Supabase |
