@@ -1,9 +1,11 @@
+<p>
 <a href="https://ram-vignesh-kumar.vercel.app">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/opening-phone.svg" />
     <img src="assets/opening.svg" width="100%" alt="Ram Vignesh Kumar, Full Stack Engineer. I design, build and ship web and mobile products, from the screen people touch to the servers behind it." />
   </picture>
 </a>
+</p>
 
 <p align="center">
   <a href="https://ram-vignesh-kumar.vercel.app"><img src="assets/button-portfolio.svg" height="44" alt="See my portfolio" /></a>
@@ -12,26 +14,32 @@
   <a href="mailto:ramkumar.k.mrc03@gmail.com"><img src="assets/button-email.svg" height="44" alt="Email" /></a>
 </p>
 
+<p>
 <a href="https://ram-vignesh-kumar.vercel.app/work/alvar-lab">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/alvar-lab-phone.svg" />
     <img src="assets/alvar-lab.svg" width="100%" alt="Alvar Lab. Online stores, counter billing and one dashboard for every order, for small shops. Built from scratch. Live and used by local shops. Read the case study." />
   </picture>
 </a>
+</p>
 
+<p>
 <a href="https://ram-vignesh-kumar.vercel.app/work/printing-app">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/printing-app-phone.svg" />
     <img src="assets/printing-app.svg" width="100%" alt="Printing Press Management App. Runs the whole workflow of a printing press, from taking an order to billing it. From a handwritten register to daily use. Read the case study." />
   </picture>
 </a>
+</p>
 
+<p>
 <a href="https://ram-vignesh-kumar.vercel.app/#tools">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/logos-phone.svg" />
     <img src="assets/logos.svg" width="100%" alt="What I work with: frontend, backend, DevOps, and AI agents and tools. The full list is in the text below." />
   </picture>
 </a>
+</p>
 
 ### What I do
 
@@ -54,9 +62,11 @@
 - Measure before optimizing, and check the result with load tests.
 - Ship in small steps and test end to end.
 
+<p>
 <a href="https://ram-vignesh-kumar.vercel.app/#contact">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/closing-phone.svg" />
     <img src="assets/closing.svg" width="100%" alt="Open to full stack roles, remote or on-site, in India or abroad. Let's talk." />
   </picture>
 </a>
+</p>
