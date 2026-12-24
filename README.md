@@ -14,23 +14,38 @@
   <a href="mailto:ramkumar.k.mrc03@gmail.com"><img src="assets/button-email.svg" height="44" alt="Email" /></a>
 </p>
 
+### Client work
+
+From my full-time job. These are private, so client names and screens are left out.
+
+- **[Multilingual CRM application](https://ram-vignesh-kumar.vercel.app/work/multilingual-crm):** I led the entire frontend from scratch: an agent builder, a real-time voice agent, one chat screen for web and WhatsApp, and a web widget.
+- **[Supply chain risk platform](https://ram-vignesh-kumar.vercel.app/work/supply-chain-platform):** I led the move to multi-tenant, and designed the APIs, the frontend architecture and a private AI agent.
+- **[High-traffic learning platform](https://ram-vignesh-kumar.vercel.app/work/learning-platform):** I led the optimization, which brought the core user journey to under 1 second.
+- **[Enterprise application modernization](https://ram-vignesh-kumar.vercel.app/work/enterprise-application):** secure single sign-on, large reports that load in seconds, and work on moving a legacy .NET project to Angular.
+
+### Personal projects, built to learn
+
 <p>
-<a href="https://ram-vignesh-kumar.vercel.app/work/alvar-lab">
+<a href="https://ram-vignesh-kumar.vercel.app/work/commerce-platform">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/alvar-lab-phone.svg" />
-    <img src="assets/alvar-lab.svg" width="100%" alt="Alvar Lab. Online stores, counter billing and one dashboard for every order, for small shops. Built from scratch. Live and used by local shops. Read the case study." />
+    <source media="(max-width: 600px)" srcset="assets/commerce-platform-phone.svg" />
+    <img src="assets/commerce-platform.svg" width="100%" alt="Multi-Tenant Commerce Platform. Online stores, counter billing and one order dashboard, with many shops on one system. Personal project, built to learn AWS and system design. Read the case study." />
   </picture>
 </a>
 </p>
 
 <p>
-<a href="https://ram-vignesh-kumar.vercel.app/work/printing-app">
+<a href="https://ram-vignesh-kumar.vercel.app/work/order-workflow-app">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/printing-app-phone.svg" />
-    <img src="assets/printing-app.svg" width="100%" alt="Printing Press Management App. Runs the whole workflow of a printing press, from taking an order to billing it. From a handwritten register to daily use. Read the case study." />
+    <source media="(max-width: 600px)" srcset="assets/order-workflow-app-phone.svg" />
+    <img src="assets/order-workflow-app.svg" width="100%" alt="Order Workflow and Billing App. Follows an order from the first entry to the final GST bill, in one installable web app. Personal project, built to practise database design and testing. Read the case study." />
   </picture>
 </a>
 </p>
+
+- **[Multi-tenant commerce platform](https://ram-vignesh-kumar.vercel.app/work/commerce-platform):** online stores, counter billing and one order dashboard, with many shops on one system. Built to learn AWS and system design, with Next.js, TypeScript, PostgreSQL, Prisma and AWS.
+- **[Order workflow and billing app](https://ram-vignesh-kumar.vercel.app/work/order-workflow-app):** one installable web app that follows an order from the first entry to the final GST bill. Built to practise database design and testing, with Next.js, TypeScript, PostgreSQL, Prisma and Supabase.
+- **[Insurance Policy Manager](https://github.com/ramkumar03-dev/insurance-policy-manager):** import, search and analyze insurance policies in one place. Built with Node.js, Express, MongoDB and React.
 
 <p>
 <a href="https://ram-vignesh-kumar.vercel.app/#tools">
@@ -49,12 +64,6 @@
 - **Security:** Keycloak, SSO, OAuth2, JWT and role-based access control.
 - **Testing:** Playwright, Vitest, Jest and load testing.
 - **AI in my work:** AI agents write the code and the tests side by side. The architecture, the plan and the final check are mine. I have also worked with LLM APIs, RAG and text-to-SQL.
-
-### Projects
-
-- **[Alvar Lab](https://www.alvarlab.com):** a multi-tenant commerce platform for small shops. Login codes and order updates go directly through the Meta WhatsApp Cloud API. Built with Next.js, TypeScript, PostgreSQL, Prisma and AWS.
-- **[Printing Press Management App](https://ram-vignesh-kumar.vercel.app/work/printing-app):** an installable web app for orders, plates and paper, stock, and GST billing. Hundreds of automated tests cover the payroll and billing rules. Built with Next.js, TypeScript, PostgreSQL, Prisma and Supabase.
-- **[Insurance Policy Manager](https://github.com/ramkumar03-dev/insurance-policy-manager):** import, search and analyze insurance policies in one place. Built with Node.js, Express, MongoDB and React.
 
 ### How I like to work
 
