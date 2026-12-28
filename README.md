@@ -35,16 +35,16 @@ From my full-time job. These are private, so client names and screens are left o
 </p>
 
 <p>
-<a href="https://ramvigneshkumar.dev/work/order-workflow-app">
+<a href="https://ramvigneshkumar.dev/work/order-to-cash-platform">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/order-workflow-app-phone.svg" />
-    <img src="assets/order-workflow-app.svg" width="100%" alt="Order Workflow and Billing App. Follows an order from the first entry to the final GST bill, in one installable web app. Personal project, built to practise database design and testing. Read the case study." />
+    <source media="(max-width: 600px)" srcset="assets/order-to-cash-platform-phone.svg" />
+    <img src="assets/order-to-cash-platform.svg" width="100%" alt="AI-Powered Order-to-Cash Platform. Follows an order from the first entry to the final GST bill, by hand or through an AI assistant. Personal project, built to practise database design, testing and self-hosted LLMs. Read the case study." />
   </picture>
 </a>
 </p>
 
 - **[Multi-tenant commerce platform](https://ramvigneshkumar.dev/work/commerce-platform):** online stores, counter billing and one order dashboard, with many shops on one system. Built to learn AWS and system design, with Next.js, TypeScript, PostgreSQL, Prisma and AWS.
-- **[Order workflow and billing app](https://ramvigneshkumar.dev/work/order-workflow-app):** one installable web app that follows an order from the first entry to the final GST bill. Built to practise database design and testing, with Next.js, TypeScript, PostgreSQL, Prisma and Supabase.
+- **[AI-powered order-to-cash platform](https://ramvigneshkumar.dev/work/order-to-cash-platform):** one installable web app that follows an order from the first entry to the final GST bill, by hand or through an AI assistant. Built with Next.js, TypeScript, PostgreSQL, Prisma, Supabase, Gemma 4 and Gemini Flash.
 - **[Insurance Policy Manager](https://github.com/ramkumar03-dev/insurance-policy-manager):** import, search and analyze insurance policies in one place. Built with Node.js, Express, MongoDB and React.
 
 <p>
